@@ -1,0 +1,11 @@
+.env
+*.env
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
